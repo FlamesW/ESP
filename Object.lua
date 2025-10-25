@@ -371,7 +371,9 @@ game:GetService("RunService").RenderStepped:Connect(function()
     for i,v in (ESP.Enabled and pairs or ipairs)(ESP.Objects) do
         if v.Update then
             local s,e = pcall(v.Update, v)
-            if not s then warn("[EU]", e, v.Object:GetFullName()) end
+            if not s then 
+				-- warn("[EU]", e, v.Object:GetFullName()) 
+			end
         end
     end
 end)
