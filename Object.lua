@@ -383,7 +383,7 @@ local ESP;
 
 shared.ESP_Load = function()
     if not ESP then
-        ESP = loadstring(game:HttpGet(""))();
+        ESP = loadstring(game:HttpGet("https://raw.githubusercontent.com/FlamesW/ESP/refs/heads/home/Object.lua"))();
         ESP:Toggle(true);
 
         ESP.Players = false;
